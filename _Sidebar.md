@@ -1,1 +1,0 @@
-SNcomp on Windows
