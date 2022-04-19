@@ -1,4 +1,4 @@
-# Welcome to the SNcomp wiki.
+### Welcome to the SNcomp wiki.
 
 
 _I hope to declutter the current readme and go into more detail on the different SNcomp options offered._
