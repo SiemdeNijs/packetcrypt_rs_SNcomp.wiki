@@ -15,7 +15,7 @@
 ### Extra's 
 * [🔧 Log miner output to file for Linux, WSL, Android]()
 * [🔧 Hide miner output except for mining rates for Linux, WSL, Android]()
-* [🔧 Enable Huge (~large~) pages / expand virtual memory for Windows]()
+* [🔧 Enable Huge(/large) pages / expand virtual memory for Windows]()
 ### Links to explorer, exchanges, docs, pools by category
 * [ℹ️ Explorer/stats link directory]()
 * [ℹ️ Active pool link directory]()
