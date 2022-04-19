@@ -1,0 +1,1 @@
+- Linux amd64 container / self - compile with SDN Auto compile with pre-configured options and create a container yourself, etc.
