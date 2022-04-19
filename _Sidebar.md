@@ -2,7 +2,7 @@
 ### Instructions for using pre-compiled packages
 * [🪟 SNcomp pre compiled for Windows]()
 * [🐧 SNcomp pre compiled for Linux]()
-* [📱 SNcomp for Android, UserLAnd, aarch64 armu package]()
+* [📱 SNcomp for Android, UserLAnd]()
 * [🐋 SNComp for docker, Linuxamd64]()
 * [🌐 SNComp deployment for Akash]()
 ### Auto self-compile the miner on Linux, WSL, Android 
