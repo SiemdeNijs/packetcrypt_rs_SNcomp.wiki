@@ -7,7 +7,7 @@
 * [🐋 SNComp for docker, Linuxamd64]()
 * [🌐 SNComp deployment for Akash]()
 
-**Auto self-compile the miner on Linux, WSL, Android**
+**Auto 'self'-compile the miner on Linux, WSL, Android**
 * [🤖 SDNautocomp for Linux, WSL, Android]()
 
 **One-click mine, deploying miner and config, linux (termux) services**
