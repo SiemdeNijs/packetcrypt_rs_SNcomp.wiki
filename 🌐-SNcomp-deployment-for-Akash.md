@@ -1,6 +1,6 @@
 ### How to use SNcomp and mine PKT on Akash
 
-Please refer to the official Akash docs if you're unfamiliar with deploying anything to it. 
+Please refer to the official [Akash docs](https://www.akashlytics.com/deploy) if you're unfamiliar with deploying anything to it. 
 
 You can use the following deployment file to mine PKT with SNcomp on the Akash Network. 
 
