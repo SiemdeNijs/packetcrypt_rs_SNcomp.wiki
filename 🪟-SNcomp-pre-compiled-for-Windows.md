@@ -1,4 +1,4 @@
-### How to download SNcomp & start mining on Windows
+### How to download SNcomp and mine PKT on Windows
 
 
 To download the packetcrypt_rs_SNcomp executable for Windows, head over to [the releases](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/releases). 
