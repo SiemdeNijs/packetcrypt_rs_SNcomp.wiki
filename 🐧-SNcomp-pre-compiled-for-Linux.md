@@ -19,7 +19,7 @@ _Side note: some people may need to use "**sudo** chmod +x ..."._
 
 
 
-### Open a terminal to work in and you can start mining right away with the following command:
+### Open a terminal and you can start mining with the following command:
 
 ```
 /root/home/packetcrypt ann -p pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com http://pktco.in
