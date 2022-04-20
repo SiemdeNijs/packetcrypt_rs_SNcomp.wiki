@@ -29,4 +29,5 @@ _Example: [Refer to the active pool link directory, and configure as wished base
 **Optional: limit the threads used by the miner:**
 
 > "X:\path\to\packetcrypt.exe ann -t 8".... and continue command, as in the example above.
-_Example: In this example 16 threads will be used. On a processor with 16 available threads, this would limit the workload to x threads._ 
+
+_Example: In this example this would limit the workload to "8" threads._ 
