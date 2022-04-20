@@ -5,7 +5,7 @@ To download the packetcrypt_rs_SNcomp executable for Windows, head over to [the 
 
 Once downloaded it's advised to rename it to "packetcrypt.exe", and place it in a easy to reach location. 
 
-Open cmd/powershell/Windows terminal and you can start mining right away with the following command:
+### Open cmd/powershell, etc. and you can start mining with the following command:
 
 ```
 X:\path\to\packetcrypt.exe ann -p pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com http://pktco.in
