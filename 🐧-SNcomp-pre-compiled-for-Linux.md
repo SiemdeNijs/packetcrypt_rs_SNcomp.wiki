@@ -7,7 +7,7 @@ Once downloaded it's advised to rename it to "packetcrypt", and place it in a ea
 
 ***
 
-### Before we can use the miner we'll have to give it executable permissions with the following command:
+### First give the miner executable permissions with the following command:
 
 ```
 chmod +x /path/to/file/packetcrypt
