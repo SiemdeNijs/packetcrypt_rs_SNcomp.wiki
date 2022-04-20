@@ -1,14 +1,14 @@
 * [🌻 Home](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki)
 
 **Instructions for using pre-compiled packages**
-* [🪟 SNcomp pre compiled for Windows]()
-* [🐧 SNcomp pre compiled for Linux]()
-* [📱 SNcomp for Android, UserLAnd]()
-* [🐋 SNComp for docker, Linuxamd64]()
-* [🌐 SNComp deployment for Akash]()
+* [🪟 SNcomp pre compiled for Windows](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%AA%9F-SNcomp-pre-compiled-for-Windows)
+* [🐧 SNcomp pre compiled for Linux](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%90%A7-SNcomp-pre-compiled-for-Linux)
+* [📱 SNcomp for Android, UserLAnd](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%93%B1-SNcomp-for-Android,-UserLAnd,-aarch64-armu-package)
+* [🐋 SNComp for docker, Linuxamd64](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%90%8B-SNcomp-docker-instructions)
+* [🌐 SNComp deployment for Akash](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%8C%90-SNcomp-deployment-for-Akash)
 
 **Auto 'self'-compile the miner on Linux, WSL, Android**
-* [🤖 SDNautocomp for Linux, WSL, Android]()
+* [🤖 SDNautocomp for Linux, WSL, Android](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%A4%96-SDNautocomp-for-Linux,-WSL,-Android)
 
 **One-click mine, deploying miner and config, linux (termux) services**
 * [👾 One click run for Windows, or WSL]()
