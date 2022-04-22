@@ -28,7 +28,7 @@ If you have any suggestions or wish to contribute, please contact me.
 | ------------- |:-------------:| -----:|
 | Instructions for using pre-compiled packages | ✅ | 5/5 |
 | Auto 'self'-compile the miner on Linux, WSL, Android | ❌ | 0/1 |
-| One-click mine, deploying miner and config, linux (termux) services | ⌛ | 3/4 |
+| One-click mine, deploying miner and config, linux (termux) services | ✅ | 3/3 |
 | Extra's | ❌ | 0/4 |
 | Links to explorer, exchanges, docs, pools by category | ❌ | 0/3 |
 | FAQ list | ❌ | 0/1 |
