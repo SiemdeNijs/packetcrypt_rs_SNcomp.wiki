@@ -4,6 +4,9 @@
 To download the packetcrypt_rs_SNcomp executable for Linux, head over to [the releases](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/releases). 
 
 _Alternatively, use wget, curl or a like if familiar with it_.
+````
+wget -O ~/packetcrypt https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/releases/download/release/packetcrypt_x8664_linux && chmod +x ~/packetcrypt
+````
 
 Once downloaded it's advised to rename it to "packetcrypt", and place it in a easy to reach location. 
 
