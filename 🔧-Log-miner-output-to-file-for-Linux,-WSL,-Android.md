@@ -6,4 +6,7 @@
 ````
 2>&1 |&tee -a /var/log/pkt.log | grep --color=never -o "annmine.rs.*Ke.*"
 ````
+
+You should edit `/var/log/pkt.log` to the destination where you want to log, it will append to the file instead of overwriting it each time.
+
 > ℹ️ Append this to the end of your mining command, or systemd service (Linux). Alternatively, edit your 'one-click' script to include this at the end.
