@@ -14,6 +14,7 @@
 * [👾 One click run for Windows, or WSL](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%91%BE-One-click-run-for-Windows,-or-WSL)
 * [👾 Linux systemd service, optionally with tmux](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%91%BE-Linux-systemd-service,-optionally-with-tmux)
 * [👾 One click run for Android](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%91%BE-One-click-run-for-Android)
+* [👾 One command install, deploy & mine for Linux Android WSL](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%91%BE-One-command-install,-deploy-&-mine-for-Linux-Android-WSL)
 
 **Extra's**
 * [🔧🚀 Set-up WSL for better performance on Windows](https://denijs.xyz/pkt-how-to-install-wsl-compile-miner)
