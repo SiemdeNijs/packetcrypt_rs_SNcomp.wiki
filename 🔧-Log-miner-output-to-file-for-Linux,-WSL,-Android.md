@@ -1,5 +1,3 @@
-🔧 Log miner output to file for Linux, WSL, Android
-
 ### How to: log miner output to a file, for Linux, WSL or Android
 
 **Log all output to a file, while still censoring output in console to only show rates**
