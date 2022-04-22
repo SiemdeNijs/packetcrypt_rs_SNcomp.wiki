@@ -17,9 +17,8 @@
 
 **Extra's**
 * [🔧🚀 Set-up WSL for better performance on Windows](https://denijs.photography/pkt-how-to-install-wsl-compile-miner)
-* [🔧 Log miner output to file for Linux, WSL, Android]()
-* [🔧 Hide miner output except for mining rates for Linux, WSL, Android]()
-* [🔧 Enable Huge(/large) pages / expand virtual memory for Windows]()
+* [🔧 Log miner output to file for Linux, WSL, Android](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%94%A7-Log-miner-output-to-file-for-Linux,-WSL,-Android)
+* [🔧 Hide miner output except for mining rates for Linux, WSL, Android](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%94%A7-Hide-miner-output-except-for-mining-rates-for-Linux,-WSL,-Android)
 
 **Links to explorer, exchanges, docs, pools by category**
 * [ℹ️ Explorer/stats link directory]()
