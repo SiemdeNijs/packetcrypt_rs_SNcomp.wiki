@@ -7,7 +7,7 @@ One could speculate about prices, or hardware costs. But especially the idea rea
 I share these instructions for other enthousiast. Perhaps, soon it'll bear fruit. Here we go.
 
 ### Fist install the UserLAnd app for Android 
-[*Click here to go to the PlayStore*](https://play.google.com/store/apps/details?id=tech.ula)
+[*Click here to go to UserLAnd on the PlayStore*](https://play.google.com/store/apps/details?id=tech.ula)
 
 1. Setup the Debian distro.
 
