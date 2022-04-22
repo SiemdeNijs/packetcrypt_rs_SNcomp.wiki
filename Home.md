@@ -15,13 +15,6 @@ If you have any suggestions or wish to contribute, please contact me.
 
 
 ***
- 
-
-> 📬Contact, questions, ideas, custom builds, general geeky-convos welcome:
-
-> Siem🌻#4926 on the PKT Cash Discord: https://discord.gg/CkNJefwW52
-
-> https://deNijs.xyz/
 
 
 | Category        | Status           | Completed/Finished  |
