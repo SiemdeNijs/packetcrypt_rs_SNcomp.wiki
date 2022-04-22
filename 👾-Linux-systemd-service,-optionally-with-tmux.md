@@ -38,13 +38,26 @@ wget -O ~/minepkt.sh https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/release
 > Done. See commands below.
 
 
-Enable/Disable autorun: "systemctl enable pkt" [or use: disable]
+Enable/Disable service
+````
+systemctl enable pkt
+````
+> ℹ️ otherwise: 'systemctl disable pkt'
 
-Stop the miner: "systemctl stop pkt"
+Stop the miner
+````
+systemctl stop pkt
+````
 
-Start the miner: "systemctl start pkt"
+Start the miner
+````
+systemctl start pkt
+````
 
-Status of the miner: "systemctl status pkt"
+Status of the miner
+````
+systemctl status pkt
+````
 
 ### **🐧 Linux native, option two: systemd with tmux (option 2)**
 
@@ -76,17 +89,26 @@ wget -O ~/pkttmuxmine.sh https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/rel
 
 > Done. See commands below.
 
-Run the above commands in order to get the the linux miner, bash file "minepkt.sh" & "pkttmuxmine.sh", & "pkt.service".
+Enable/Disable service
+````
+systemctl enable pkt
+````
+> ℹ️ otherwise: 'systemctl disable pkt'
 
-Enable/Disable autorun: "systemctl enable pkt"
+Stop the miner
+````
+systemctl stop pkt
+````
 
-or "systemctl disable pkt"
+Start the miner
+````
+systemctl start pkt
+````
 
-Stop the miner: "systemctl stop pkt"
-
-Start the miner: "systemctl start pkt"
-
-Status of the miner: "systemctl status pkt"
+Status of the miner
+````
+systemctl status pkt
+````
 
 **Tmux session is called "miner"**
 
