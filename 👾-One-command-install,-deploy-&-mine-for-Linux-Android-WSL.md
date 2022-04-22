@@ -2,8 +2,6 @@
 
 This can come in handy for people managing multiple devices. All you need is a place to host your configuration file (minepkt.sh). This contains the miner command. The file will be grabbed, as will the miner & tmux file. Once all of that is done it'll directly start mining. 
 
-You could in this way host your minerconfig locally, only edit it once, and run this command in a cron-job or push it to your miners with ease.
-
 
 ***
 
