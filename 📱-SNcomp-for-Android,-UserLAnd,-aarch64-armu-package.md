@@ -67,7 +67,7 @@ wget -O ~/pkttmuxmine.sh https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/rel
 
 ***
 
-### ⚠️ edit to the config your address, use the following command:
+### ⚠️ edit the config to your address, use the following command:
 
 ````
 nano ~/minepkt.sh
