@@ -24,7 +24,7 @@ _Side note: some people may need to use "**sudo** chmod +x ..."._
 ### Open a terminal and you can start mining with the following command:
 
 ```
-/root/home/packetcrypt ann -p pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com http://pktco.in
+/root/home/packetcrypt ann -p pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com
 ```
 
 > "/root/home/packetcrypt" : replace this to the path where you've placed the miner.
@@ -35,7 +35,7 @@ _Example: "/root/home/packetcrypt"._
 
 _Example: "pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj"._
 
-> "http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com http://pktco.in" : replace this with your preferred pool order.
+> "http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com" : replace this with your preferred pool order.
 
 _Example: [Refer to the active pool link directory, and configure as wished based on difficulty, etc.]()_
 
