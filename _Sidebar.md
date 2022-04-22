@@ -7,7 +7,7 @@
 * [🐋 SNComp for docker, Linuxamd64](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%90%8B-SNcomp-docker-instructions)
 * [🌐 SNComp deployment for Akash](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%8C%90-SNcomp-deployment-for-Akash)
 
-**Auto 'self'-compile the miner on Linux, WSL, Android**
+**🤖 SDNautocomp: compile the official miner automatically**
 * [🤖 SDNautocomp for Linux, WSL, Android](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%A4%96-SDNautocomp-for-Linux,-WSL,-Android)
 
 **One-click mine, deploying miner and config, linux (termux) services**
