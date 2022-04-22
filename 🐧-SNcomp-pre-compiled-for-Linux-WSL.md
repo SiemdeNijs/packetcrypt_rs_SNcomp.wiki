@@ -1,4 +1,4 @@
-### How to download SNcomp and mine PKT on Linux
+### How to download SNcomp and mine PKT on Linux or WSL
 
 
 To download the packetcrypt_rs_SNcomp executable for Linux, head over to [the releases](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/releases). 
