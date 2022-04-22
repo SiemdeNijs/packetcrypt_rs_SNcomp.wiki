@@ -8,7 +8,7 @@ Once downloaded it's advised to rename it to "packetcrypt.exe", and place it in 
 ### Open cmd/powershell, etc. and you can start mining with the following command:
 
 ```
-X:\path\to\packetcrypt.exe ann -p pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com http://pktco.in
+X:\path\to\packetcrypt.exe ann -p pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com
 ```
 
 > "X:\path\to\packetcrypt.exe" : replace this to the path where you've placed the executable.
@@ -19,7 +19,7 @@ _Example: "C:\Users\Siem\pkt\packetcrypt.exe"._
 
 _Example: "pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj"._
 
-> "http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com http://pktco.in" : replace this with your preferred pool order.
+> "http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com" : replace this with your preferred pool order.
 
 _Example: [Refer to the active pool link directory, and configure as wished based on difficulty, etc]()._
 
