@@ -3,9 +3,7 @@
 
 > 📬Contact, questions, ideas, custom builds, general geeky-convos welcome:
 
-> Siem🌻#4926  on the PKT Cash Discord: https://discord.gg/nPmBHFKWV2
-
-> https://deNijs.xyz/
+> Siem🌻#4926  on the PKT Cash Discord: https://discord.gg/nPmBHFKWV2 or https://deNijs.xyz/
 
 > https://docs.pkt.cash/
 
