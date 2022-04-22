@@ -12,7 +12,7 @@
 
 **One-click mine, deploying miner and config, linux (termux) services**
 * [👾 One click run for Windows, or WSL](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%91%BE-One-click-run-for-Windows,-or-WSL)
-* [👾 Linux systemd service, optionally with tmux]()
+* [👾 Linux systemd service, optionally with tmux](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%91%BE-Linux-systemd-service,-optionally-with-tmux)
 * [👾 One click run for Android](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/wiki/%F0%9F%91%BE-One-click-run-for-Android)
 * [👾🤖 Auto deploy miner + config, run miner for Linux, Android]()
 
