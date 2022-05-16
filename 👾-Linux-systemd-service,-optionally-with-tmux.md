@@ -29,6 +29,12 @@ wget -O ~/minepkt.sh https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/release
 
 > Hit CTRL + X To exit, "Y" to save when prompted.
 
+**Use the following command on Debian/Ubuntu, etc, to get the full path**
+
+```
+readlink -e ~/minepkt.sh
+```
+
 > sudo nano /etc/systemd/system/pkt.service **⚠️ edit ~/minepkt.sh path to your path ! For example /root/minepkt.sh ! ⚠️**.
 > 
 > Hit CTRL + X To exit, "Y" to save when prompted.
@@ -80,6 +86,12 @@ wget -O ~/pkttmuxmine.sh https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/rel
 > sudo nano ~/minepkt.sh **⚠️ edit to your personal pkt address ! ⚠️** Optionally add "-t *number*" to limit the threads used
 
 > Hit CTRL + X To exit, "Y" to save when prompted.
+
+**Use the following command on Debian/Ubuntu, etc, to get the full path**
+
+```
+readlink -e ~/minepkt.sh
+```
 
 > sudo nano /etc/systemd/system/pkt.service **⚠️ edit ~/pkttmuxmine.sh path to your path ! For example /root/pkttmuxmine.sh ! ⚠️**.
 > 
