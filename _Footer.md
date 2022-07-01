@@ -8,3 +8,5 @@
 > 📬Contact, questions, ideas, custom builds, general geeky-convos welcome:
 
 > Siem🌻#4926  on the PKT Cash Discord: https://discord.gg/nPmBHFKWV2 or https://deNijs.xyz/
+
+> Trade $PKT on [Bittrex (click here)](https://bittrex.com/discover/join?referralCode=T2Y-1DB-5NR) or [BitMart (click here)](https://www.bitmart.com/register-referral/en?r=W7WxQk)
