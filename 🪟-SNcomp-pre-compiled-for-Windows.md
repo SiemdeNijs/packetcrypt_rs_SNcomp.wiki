@@ -3,25 +3,25 @@
 
 To download the packetcrypt_rs_SNcomp executable for Windows, head over to [the releases](https://github.com/SiemdeNijs/packetcrypt_rs_SNcomp/releases). 
 
-Once downloaded it's advised to rename it to "packetcrypt.exe", and place it in a easy to reach location. 
+Once downloaded, it's advised to rename it to "packetcrypt.exe" and place it in an easy-to-reach location. 
 
-### Open cmd/powershell, etc. and you can start mining with the following command:
+### Open cmd/powershell, etc., and you can start mining with the following command:
 
 ```
 X:\path\to\packetcrypt.exe ann -p pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com
 ```
 
-> "X:\path\to\packetcrypt.exe" : replace this to the path where you've placed the executable.
+> "X:\path\to\packetcrypt.exe": replace this with the path where you've placed the executable.
 
 _Example: "C:\Users\Siem\pkt\packetcrypt.exe"._
 
-> "pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj" : replace this with your own PKT address.
+> "pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj": replace this with your own PKT address.
 
 _Example: "pkt1qc4l3wgtkx3t4qez6pun5k73cktcdczkqqutwnj"._
 
-> "http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com" : replace this with your preferred pool order.
+> "http://pool.pkt.world http://pool.pktpool.io http://pool.pkteer.com": replace this with your preferred pool order.
 
-_Example: [Refer to the active pool link directory, and configure as wished based on difficulty, etc]()._
+_Example: [Refer to the active pool link directory, and configure as wished based on difficulty, etc.]()._
 
 
 ***
@@ -30,4 +30,4 @@ _Example: [Refer to the active pool link directory, and configure as wished base
 
 > "X:\path\to\packetcrypt.exe ann -t 8".... and continue command, as in the example above.
 
-_Example: In this example this would limit the workload to "8" threads._ 
+_Example: In this example, this would limit the workload to "8" threads._ 
